@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laura de Paris — Micropigmentação de Precisão | Lisboa</title>
+<meta name="description" content="Micropigmentação de precisão em Lisboa. Sobrancelhas hiperrealistas, lip blush, eyeliner, reconstrução de aréola e camuflagem de cicatrizes com Laura de Paris, especialista internacional premiada.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FDFCFA;
+    --cream-alt:#F5F2EA;
+    --green:#3B4126;
+    --green-deep:#2E331F;
+    --green-mid:#5B6440;
+    --green-soft:#EEF0E4;
+    --gold:#AD8752;
+    --gold-light:#AD8752;
+    --taupe:#B7AA9F;
+    --ink:#33302B;
+    --ink-soft:#736C60;
+    --line:#E5E0D3;
+    --radius:2px;
+    --maxw:1180px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Jost',sans-serif;
+    font-weight:300;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,.serif{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    color:var(--green);
+    line-height:1.15;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px;}
+  .eyebrow{
+    font-family:'Jost',sans-serif;
+    font-size:12px;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:500;
+    margin-bottom:14px;
+    display:inline-block;
+  }
+  .hairline{
+    width:44px;height:1px;background:var(--gold);
+    margin:0 auto 18px;
+  }
+  .hairline.left{margin:0 0 18px;}
+  section{padding:110px 0;}
+  @media (max-width:768px){ section{padding:70px 0;} .wrap{padding:0 22px;} }
+
+  /* ===== NAV ===== */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(246,243,236,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+    transition:.3s;
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 32px;max-width:var(--maxw);margin:0 auto;
+  }
+  .brand{display:flex;align-items:center;gap:12px;}
+  .brand img{height:30px;width:auto;}
+  .brand span{font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:.04em;color:var(--green);}
+  nav.links{display:flex;gap:34px;align-items:center;}
+  nav.links a{
+    font-size:13px;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--ink);position:relative;padding:4px 0;
+  }
+  nav.links a:hover{color:var(--gold);}
+  .nav-cta{
+    background:var(--green);color:var(--cream)!important;
+    padding:11px 24px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  }
+  .nav-cta:hover{background:var(--gold);color:var(--cream)!important;}
+  .burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;}
+  .burger span{width:24px;height:1.5px;background:var(--green);display:block;}
+  @media (max-width:920px){
+    nav.links{
+      position:fixed;top:66px;left:0;right:0;bottom:0;
+      background:var(--cream);flex-direction:column;justify-content:flex-start;
+      padding:40px 32px;gap:26px;transform:translateX(100%);transition:.35s;
+    }
+    nav.links.open{transform:translateX(0);}
+    .burger{display:flex;}
+    .nav-cta{display:none;}
+  }
+
+  /* ===== HERO ===== */
+  .hero{
+    min-height:96vh;display:flex;align-items:center;
+    position:relative;overflow:hidden;
+    background:var(--cream);
+    padding-top:100px;
+  }
+  .hero::before{
+    content:'';position:absolute;inset:0;
+    background:
+      radial-gradient(ellipse at 78% 15%, rgba(59,65,38,0.06), transparent 55%),
+      radial-gradient(ellipse at 10% 90%, rgba(173,135,82,0.08), transparent 55%);
+  }
+  .hero-arc{
+    position:absolute;right:-8%;top:50%;transform:translateY(-50%);
+    width:60vw;max-width:780px;opacity:1;
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;
+    padding:0 32px;width:100%;
+  }
+  .hero .eyebrow{color:var(--gold);}
+  .hero h1{
+    font-size:clamp(42px,6.2vw,84px);
+    color:var(--green);
+    max-width:820px;
+    font-weight:400;
+  }
+  .hero h1 em{font-style:italic;color:var(--gold);font-weight:400;}
+  .hero p.lede{
+    color:var(--ink-soft);font-size:18px;max-width:520px;margin-top:26px;font-weight:300;
+  }
+  .hero-cta{display:flex;gap:16px;margin-top:44px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:15px 30px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;
+    border:1px solid var(--green);transition:.25s;
+  }
+  .btn-solid{background:var(--green);color:var(--cream);border-color:var(--green);}
+  .btn-solid:hover{background:var(--gold);border-color:var(--gold);}
+  .btn-ghost{color:var(--green);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--green);background:var(--green-soft);}
+  .hero-badges{
+    display:flex;gap:36px;margin-top:70px;flex-wrap:wrap;
+    border-top:1px solid var(--line);padding-top:28px;max-width:700px;
+  }
+  .hero-badges div{color:var(--ink-soft);font-size:12.5px;letter-spacing:.03em;}
+  .hero-badges strong{display:block;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--green);font-weight:500;}
+
+  /* ===== SOBRE ===== */
+  .sobre{background:var(--cream);}
+  .sobre-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:70px;align-items:center;}
+  @media (max-width:860px){.sobre-grid{grid-template-columns:1fr;gap:40px;}}
+  .sobre-frame{
+    position:relative;border:1px solid var(--line);padding:26px;
+    background:var(--cream-alt);
+  }
+  .sobre-photo{
+    aspect-ratio:4/5;background:linear-gradient(155deg,#EFECE2,#E2DCCB);
+    display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
+  }
+  .sobre-photo img.retrato{width:100%;height:100%;object-fit:cover;object-position:top center;}
+  .sobre-award{
+    position:absolute;bottom:-24px;left:-24px;background:var(--green);color:var(--cream);
+    padding:16px 20px;max-width:200px;font-size:12px;line-height:1.4;letter-spacing:.02em;
+  }
+  .sobre-award strong{display:block;font-family:'Cormorant Garamond',serif;font-size:15px;margin-bottom:2px;color:var(--gold);}
+  .sobre h2{font-size:clamp(32px,3.6vw,46px);margin-bottom:22px;}
+  .sobre p{color:var(--ink-soft);font-size:16px;margin-bottom:18px;font-weight:300;}
+  .sobre-stats{display:flex;gap:40px;margin-top:34px;padding-top:30px;border-top:1px solid var(--line);flex-wrap:wrap;}
+  .sobre-stats div strong{display:block;font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--green);font-weight:500;}
+  .sobre-stats div span{font-size:12px;color:var(--ink-soft);letter-spacing:.04em;}
+  .sobre-locais{margin-top:28px;display:flex;gap:10px;flex-wrap:wrap;}
+  .pill{
+    border:1px solid var(--taupe);padding:7px 16px;font-size:12px;letter-spacing:.04em;
+    color:var(--ink-soft);
+  }
+
+  /* ===== SERVICOS ===== */
+  .servicos{background:var(--cream-alt);}
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 64px;}
+  .sec-head h2{font-size:clamp(32px,3.6vw,46px);}
+  .sec-head p{color:var(--ink-soft);margin-top:16px;font-size:16px;}
+  .serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  @media (max-width:900px){.serv-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:600px){.serv-grid{grid-template-columns:1fr;}}
+  .serv-card{
+    background:var(--cream-alt);padding:40px 34px;transition:.25s;
+  }
+  .serv-card:hover{background:var(--cream);}
+  .serv-icon{width:40px;height:40px;margin-bottom:22px;color:var(--gold);}
+  .serv-card h3{font-size:23px;margin-bottom:12px;font-weight:500;}
+  .serv-card p{color:var(--ink-soft);font-size:14.5px;font-weight:300;}
+  .serv-card .tag{
+    display:inline-block;margin-top:16px;font-size:11px;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold);padding-bottom:2px;
+  }
+  .serv-card.formacao{background:var(--cream);box-shadow:inset 0 0 0 1px var(--green);}
+  .serv-card.formacao h3{color:var(--green);}
+  .serv-card.formacao .serv-icon{color:var(--green);}
+  .serv-card.formacao .tag{color:var(--green);border-color:var(--green);}
+  .formacao-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:20px;}
+  .formacao-fotos img{width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid var(--line);}
+
+  /* ===== ANTES E DEPOIS ===== */
+  .resultados{background:var(--cream);}
+  .res-tabs{display:flex;gap:10px;justify-content:center;margin-bottom:44px;flex-wrap:wrap;}
+  .res-tab{
+    padding:9px 20px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;
+    border:1px solid var(--line);cursor:pointer;background:transparent;color:var(--ink-soft);
+    font-family:'Jost',sans-serif;font-weight:400;transition:.2s;
+  }
+  .res-tab.active,.res-tab:hover{background:var(--green);color:var(--cream);border-color:var(--green);}
+  .res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  @media (max-width:860px){.res-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.res-grid{grid-template-columns:1fr;}}
+  .res-item{border:1px solid var(--line);overflow:hidden;background:var(--cream-alt);}
+  .res-photo{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top center;display:block;}
+  .res-photo.single{object-position:center;}
+  .res-caption{padding:16px 18px;}
+  .res-caption strong{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--green);font-weight:500;}
+  .res-caption span{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:2px;}
+  .res-note{
+    text-align:center;margin-top:40px;font-size:13.5px;color:var(--ink-soft);
+    border:1px dashed var(--taupe);padding:16px 24px;max-width:560px;margin-left:auto;margin-right:auto;
+  }
+
+  /* ===== CUIDADOS ===== */
+  .cuidados{background:var(--green-soft);position:relative;overflow:hidden;}
+  .cu-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);}
+  @media (max-width:760px){.cu-grid{grid-template-columns:1fr;}}
+  .cu-col{background:var(--cream);padding:44px 40px;}
+  .cu-col h3{color:var(--green);font-size:24px;margin-bottom:22px;display:flex;align-items:center;gap:12px;}
+  .cu-col h3::before{content:'';width:26px;height:1px;background:var(--gold);}
+  .cu-col ul{list-style:none;}
+  .cu-col li{
+    padding:12px 0;border-top:1px solid var(--line);
+    font-size:14.5px;color:var(--ink-soft);font-weight:300;display:flex;gap:12px;
+  }
+  .cu-col li::before{content:'—';color:var(--gold);flex-shrink:0;}
+
+  /* ===== FAQ ===== */
+  .faq{background:var(--cream);}
+  .faq-wrap{max-width:820px;margin:0 auto;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-item summary{
+    list-style:none;cursor:pointer;padding:26px 0;
+    display:flex;justify-content:space-between;align-items:center;gap:20px;
+    font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--green);font-weight:500;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary .plus{
+    font-family:'Jost',sans-serif;font-size:22px;color:var(--gold);flex-shrink:0;
+    transition:.25s;font-weight:300;
+  }
+  .faq-item[open] summary .plus{transform:rotate(45deg);}
+  .faq-item p{color:var(--ink-soft);padding-bottom:26px;font-size:15.5px;max-width:680px;font-weight:300;}
+
+  /* ===== AVALIACOES ===== */
+  .avaliacoes{background:var(--cream-alt);text-align:center;}
+  .stars{color:var(--gold);font-size:22px;letter-spacing:4px;margin-bottom:18px;}
+  .av-score{font-family:'Cormorant Garamond',serif;font-size:64px;color:var(--green);font-weight:500;line-height:1;}
+  .av-score span{font-size:20px;color:var(--ink-soft);font-family:'Jost',sans-serif;}
+  .av-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:54px 0 40px;text-align:left;align-items:start;}
+  @media (max-width:860px){.av-grid{grid-template-columns:1fr;}}
+  @media (min-width:861px) and (max-width:1080px){.av-grid{grid-template-columns:repeat(2,1fr);}}
+  .av-card{background:var(--cream);border:1px solid var(--line);padding:30px;}
+  .av-card .stars{font-size:14px;margin-bottom:14px;}
+  .av-card p{color:var(--ink-soft);font-size:14.5px;font-style:italic;font-family:'Cormorant Garamond',serif;font-size:18px;line-height:1.5;}
+  .av-card .who{margin-top:16px;font-family:'Jost',sans-serif;font-size:12.5px;color:var(--ink-soft);font-style:normal;letter-spacing:.03em;}
+
+  /* ===== CONTATO ===== */
+  .contato{background:var(--cream);}
+  .contato-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:70px;}
+  @media (max-width:860px){.contato-grid{grid-template-columns:1fr;gap:44px;}}
+  .contato h2{color:var(--green);font-size:clamp(32px,3.6vw,48px);}
+  .contato .eyebrow{color:var(--gold);}
+  .contato > .wrap > p{color:var(--ink-soft);}
+  .contact-list{margin-top:36px;display:flex;flex-direction:column;gap:0;}
+  .contact-item{
+    display:flex;align-items:center;gap:18px;padding:20px 0;
+    border-top:1px solid var(--line);
+  }
+  .contact-item:last-child{border-bottom:1px solid var(--line);}
+  .contact-item .ic{
+    width:42px;height:42px;border:1px solid var(--green);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--green);
+  }
+  .contact-item div a, .contact-item div p{font-size:16px;color:var(--ink);}
+  .contact-item div span{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:3px;}
+  .map-card{background:var(--green-soft);padding:36px;border:1px solid var(--line);}
+  .map-card h4{color:var(--green);font-size:22px;margin-bottom:10px;}
+  .map-card p{color:var(--ink-soft);font-size:14.5px;margin-bottom:24px;}
+  .map-placeholder{
+    aspect-ratio:16/10;background:
+      repeating-linear-gradient(45deg, rgba(59,65,38,0.05) 0 2px, transparent 2px 14px),
+      #E9E4D6;
+    border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+    margin-bottom:20px;
+  }
+  .map-placeholder span{color:var(--green);font-size:12px;letter-spacing:.06em;text-transform:uppercase;}
+  .future-note{
+    margin-top:40px;padding-top:28px;border-top:1px solid var(--line);
+    font-size:13.5px;color:var(--ink-soft);
+  }
+  .future-note strong{color:var(--green);font-weight:500;}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--green-soft);color:var(--ink-soft);padding:50px 0 30px;border-top:1px solid var(--line);}
+  .foot-grid{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;padding-bottom:30px;border-bottom:1px solid var(--line);}
+  .foot-brand{display:flex;align-items:center;gap:12px;}
+  .foot-brand img{height:34px;filter:sepia(1) saturate(2) hue-rotate(30deg) brightness(0.55);}
+  .foot-brand span{font-family:'Cormorant Garamond',serif;color:var(--green);font-size:19px;}
+  .foot-links{display:flex;gap:26px;flex-wrap:wrap;}
+  .foot-links a{font-size:12.5px;letter-spacing:.04em;color:var(--ink-soft);}
+  .foot-links a:hover{color:var(--gold);}
+  .foot-bottom{padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:11.5px;color:var(--ink-soft);letter-spacing:.03em;}
+
+  /* WhatsApp float */
+  .wa-float{
+    position:fixed;bottom:26px;right:26px;z-index:90;
+    width:58px;height:58px;background:var(--gold);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(0,0,0,0.25);color:var(--green-deep);
+    transition:.25s;
+  }
+  .wa-float:hover{background:var(--gold-light);transform:scale(1.06);}
+
+  ::selection{background:var(--gold-light);color:var(--green-deep);}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="nav">
+    <a href="#top" class="brand">
+      <img src="assets/monogram-icon.png" alt="Laura de Paris">
+      <span>Laura de Paris</span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#resultados">Antes &amp; Depois</a>
+      <a href="#cuidados">Cuidados</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contacto</a>
+    </nav>
+    <a href="https://wa.me/351912697424?text=Ol%C3%A1%20Laura%2C%20gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o" class="nav-cta">Marcar avaliação</a>
+    <button class="burger" id="burgerBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <svg class="hero-arc" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M120 500 C120 300, 160 120, 380 100" stroke="#3B4126" stroke-opacity="0.18" stroke-width="1"/>
+    <path d="M60 460 C60 260, 110 90, 340 60" stroke="#AD8752" stroke-opacity="0.22" stroke-width="1"/>
+  </svg>
+  <div class="hero-inner">
+    <span class="eyebrow">Micropigmentação &amp; Tatuagem Paramédica</span>
+    <h1>A arte da pele<br><em>naturalmente</em> restaurada.</h1>
+    <p class="lede">Mais de 11 anos a devolver naturalidade, simetria e confiança através da micropigmentação de precisão — em Lisboa, e onde a Laura de Paris estiver.</p>
+    <div class="hero-cta">
+      <a href="https://wa.me/351912697424?text=Ol%C3%A1%20Laura%2C%20gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o" class="btn btn-solid">Marcar avaliação</a>
+      <a href="#servicos" class="btn btn-ghost">Ver procedimentos</a>
+    </div>
+    <div class="hero-badges">
+      <div><strong>11+</strong>anos de experiência internacional</div>
+      <div><strong>4</strong>países de atuação clínica</div>
+      <div><strong>Top 5</strong>World Wide Conference — Holanda</div>
+      <div><strong>1º</strong>lugar Amiea Talents Championship</div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-frame">
+      <div class="sobre-photo">
+        <img class="retrato" src="assets/laura-retrato.jpg" alt="Laura de Paris, especialista em micropigmentação">
+      </div>
+      <div class="sobre-award">
+        <strong>Amiea Talents Championship</strong>
+        Vencedora — reconhecimento internacional em micropigmentação
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Quem sou eu</span>
+      <h2>Laura Carneiro <br>de Paris</h2>
+      <p>Especialista internacional premiada em Micropigmentação e Tatuagem Paramédica, com mais de uma década de experiência clínica em Portugal, Brasil, Luxemburgo e Egito.</p>
+      <p>Reconhecida pela excelência em tatuagem estética e paramédica através de prémios internacionais, convites para formações, palestras em congressos e demonstrações ao vivo — sou vencedora do <strong>Amiea Talents Championship</strong> e finalista Top 5 na <strong>World Wide Conference</strong>, na Holanda.</p>
+      <p>O meu trabalho é reconhecido pelos resultados naturais e restauradores em sobrancelhas hiperrealistas, procedimentos labiais avançados, camuflagem de cicatrizes e reconstrução 3D de aréolas — alcançados através de precisão técnica, sensibilidade artística e conhecimento clínico avançado. Sou também regularmente convidada para elevar o padrão de cuidado em clínicas de estética e cirurgia plástica.</p>
+      <div class="sobre-stats">
+        <div><strong>11+</strong><span>Anos de experiência</span></div>
+        <div><strong>4</strong><span>Países de atuação</span></div>
+        <div><strong>5000+</strong><span>Procedimentos realizados</span></div>
+      </div>
+      <div class="sobre-locais">
+        <span class="pill">📍 Lisboa, Portugal</span>
+        <span class="pill">✈️ Brasil — atendimentos periódicos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">O que faço</span>
+      <h2>Procedimentos</h2>
+      <p>Cada técnica é adaptada à anatomia, tom de pele e objetivo de cada pessoa — sempre com foco em naturalidade.</p>
+    </div>
+  </div>
+  <div class="wrap" style="padding:0;">
+    <div class="serv-grid">
+
+      <div class="serv-card">
+        <svg class="serv-icon" viewBox="0 0 40 40" fill="none"><path d="M4 26C10 14 18 10 28 12C33 13 36 17 36 17" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M6 24C11 15 18 12 27 14" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.5"/></svg>
+        <h3>Sobrancelhas Hiperrealistas</h3>
+        <p>Técnica fio a fio de altíssima precisão que reconstrói cada pelo individualmente, criando volume, simetria e um resultado indistinguível do natural.</p>
+        <span class="tag">Fio a fio · Nanobrows · Combinada</span>
+      </div>
+
+      <div class="serv-card">
+        <svg class="serv-icon" viewBox="0 0 40 40" fill="none"><path d="M6 20C10 14 30 14 34 20C30 26 10 26 6 20Z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        <h3>Lip Blush</h3>
+        <p>Devolve cor, contorno e simetria aos lábios com um efeito aveludado e natural, corrigindo assimetrias e realçando o contorno natural da boca.</p>
+        <span class="tag">Contorno · Cor · Volume óptico</span>
+      </div>
+
+      <div class="serv-card">
+        <svg class="serv-icon" viewBox="0 0 40 40" fill="none"><ellipse cx="20" cy="20" rx="14" ry="8" stroke="currentColor" stroke-width="1.3"/><circle cx="20" cy="20" r="3.2" stroke="currentColor" stroke-width="1.3"/></svg>
+        <h3>Eyeliner / Micropigmentação de Olhos</h3>
+        <p>Traço fino ou marcado entre os cílios, realçando o olhar com um resultado discreto e duradouro, sem depender de maquilhagem diária.</p>
+        <span class="tag">Tightline · Traço clássico</span>
+      </div>
+
+      <div class="serv-card">
+        <svg class="serv-icon" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="1.3"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.3"/></svg>
+        <h3>Reconstrução 3D de Aréolas</h3>
+        <p>Reconstrução paramédica de aréola e mamilo após mastectomia, com efeito tridimensional realista de cor, textura e profundidade.</p>
+        <span class="tag">Pós-mastectomia · 3D</span>
+      </div>
+
+      <div class="serv-card">
+        <svg class="serv-icon" viewBox="0 0 40 40" fill="none"><path d="M10 30C14 20 16 12 26 10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M12 28C16 20 18 14 25 12" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.5"/></svg>
+        <h3>Correção de Cicatriz Periareolar</h3>
+        <p>Camuflagem especializada de cicatrizes resultantes de cirurgias mamárias, devolvendo uniformidade de cor à zona da aréola.</p>
+        <span class="tag">Camuflagem · Uniformização de cor</span>
+      </div>
+
+      <div class="serv-card">
+        <svg class="serv-icon" viewBox="0 0 40 40" fill="none"><path d="M8 32C16 20 18 14 12 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M20 32C26 24 28 18 24 10" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.5"/></svg>
+        <h3>Mais Procedimentos Paramédicos</h3>
+        <p>Camuflagem de cicatrizes em qualquer zona do corpo e outras técnicas paramédicas complementares, sempre com foco em uniformizar tom e textura da pele.</p>
+        <span class="tag">Corpo · Rosto</span>
+      </div>
+
+      <div class="serv-card formacao">
+        <svg class="serv-icon" viewBox="0 0 40 40" fill="none"><path d="M4 14L20 7L36 14L20 21L4 14Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M11 18V27C11 27 15 31 20 31C25 31 29 27 29 27V18" stroke="currentColor" stroke-width="1.3"/></svg>
+        <h3>Formação para Profissionais</h3>
+        <p>Partilho 11 anos de experiência internacional com profissionais que já atuam na área, em formações teórico-práticas nas técnicas cosmética e paramédica.</p>
+        <span class="tag">Individual · Turmas reduzidas</span>
+        <div class="formacao-fotos">
+          <img src="assets/formacao-1.jpg" alt="Laura de Paris em congresso internacional de micropigmentação">
+          <img src="assets/formacao-2.jpg" alt="Laura de Paris a formar profissionais em evento internacional">
+          <img src="assets/formacao-3.jpg" alt="Demonstração prática de sobrancelhas hiperrealistas">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="resultados" id="resultados">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Portfólio</span>
+      <h2>Antes &amp; Depois</h2>
+      <p>Uma amostra de resultados reais, sempre com autorização das clientes.</p>
+    </div>
+    <div class="res-tabs">
+      <button class="res-tab active">Sobrancelhas</button>
+      <button class="res-tab">Lábios</button>
+      <button class="res-tab">Aréola &amp; Cicatriz</button>
+      <button class="res-tab">Eyeliner</button>
+    </div>
+    <div class="res-grid">
+      <div class="res-item">
+        <img class="res-photo" src="assets/ba-sobrancelhas.jpg" alt="Antes e depois de sobrancelhas hiperrealistas">
+        <div class="res-caption"><strong>Sobrancelhas Hiperrealistas</strong><span>Técnica fio a fio</span></div>
+      </div>
+      <div class="res-item">
+        <img class="res-photo" src="assets/ba-labios.jpg" alt="Antes e depois de lip blush">
+        <div class="res-caption"><strong>Lip Blush</strong><span>Contorno e cor natural</span></div>
+      </div>
+      <div class="res-item">
+        <img class="res-photo" src="assets/ba-areola.jpg" alt="Antes e depois de reconstrução de aréola 3D">
+        <div class="res-caption"><strong>Reconstrução de Aréola 3D</strong><span>Micropigmentação paramédica</span></div>
+      </div>
+      <div class="res-item">
+        <img class="res-photo" src="assets/ba-cicatriz.jpg" alt="Antes e depois de camuflagem de cicatriz">
+        <div class="res-caption"><strong>Camuflagem de Cicatriz</strong><span>Uniformização de cor</span></div>
+      </div>
+      <div class="res-item">
+        <img class="res-photo single" src="assets/eyeliner.jpg" alt="Resultado de micropigmentação de eyeliner">
+        <div class="res-caption"><strong>Eyeliner</strong><span>Traço clássico</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cuidados" id="cuidados">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Antes de vir · Depois de sair</span>
+      <h2>Cuidados Pré e Pós-Procedimento</h2>
+      <p>Seguir estas indicações é essencial para um resultado seguro, uniforme e duradouro.</p>
+    </div>
+    <div class="cu-grid">
+      <div class="cu-col">
+        <h3>Cuidados Pré-Procedimento</h3>
+        <ul>
+          <li>Evite exposição solar e solário nas 2 semanas anteriores</li>
+          <li>Não use ácidos, retinol ou esfoliantes na zona, 1 semana antes</li>
+          <li>Evite álcool e cafeína em excesso nas 24h anteriores</li>
+          <li>Não tome aspirina ou anti-inflamatórios sem indicação médica</li>
+          <li>Não faça bótox ou preenchimento na zona, com pelo menos 15 dias de intervalo</li>
+          <li>Venha sem maquilhagem na área a tratar</li>
+          <li>Informe sobre gravidez, amamentação ou condições de pele</li>
+        </ul>
+      </div>
+      <div class="cu-col">
+        <h3>Cuidados Pós-Procedimento</h3>
+        <ul>
+          <li>Mantenha a zona limpa e seca nas primeiras 24 horas</li>
+          <li>Aplique o produto de cicatrização indicado, na quantidade recomendada</li>
+          <li>Evite sol direto, sauna, piscina e mar durante a cicatrização (7–14 dias)</li>
+          <li>Não retire as cascas que se formam naturalmente</li>
+          <li>Evite maquilhagem na área até à cicatrização completa</li>
+          <li>Evite exercício físico intenso e transpiração excessiva nos primeiros dias</li>
+          <li>Compareça à sessão de retoque, entre 30 a 45 dias após o procedimento</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Dúvidas Comuns</h2>
+    </div>
+    <div class="faq-wrap">
+
+      <details class="faq-item" open>
+        <summary>A micropigmentação dói? <span class="plus">+</span></summary>
+        <p>É aplicado anestésico tópico antes e durante o procedimento, o que torna o desconforto mínimo para a maioria das pessoas. A sensibilidade varia conforme a zona e o limiar individual de cada cliente.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Quanto tempo dura o resultado? <span class="plus">+</span></summary>
+        <p>Em média, entre 1 a 3 anos, dependendo do tipo de pele, exposição solar, cuidados pós-procedimento e técnica utilizada. Procedimentos paramédicos, como reconstrução de aréola, tendem a durar mais tempo.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Quantas sessões são necessárias? <span class="plus">+</span></summary>
+        <p>Normalmente 2 sessões: o procedimento inicial e uma sessão de retoque entre 30 a 45 dias depois, para ajustar cor e simetria após o processo natural de cicatrização.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Posso fazer se estiver grávida ou a amamentar? <span class="plus">+</span></summary>
+        <p>Não é recomendado realizar micropigmentação durante a gravidez ou amamentação. É importante informar sobre esta condição antes de agendar a avaliação.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Como funciona a reconstrução de aréola após mastectomia? <span class="plus">+</span></summary>
+        <p>É um procedimento paramédico que recria, através de pigmentos e técnica 3D, o efeito visual de volume, cor e textura de uma aréola natural, ajudando a devolver confiança após a cirurgia.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Atende fora de Lisboa? <span class="plus">+</span></summary>
+        <p>Sim. Além de Lisboa, realizo atendimentos periódicos no Brasil, e brevemente passarei a atender também na Califórnia, EUA. As datas são divulgadas no Instagram com antecedência.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Como funcionam as formações para profissionais? <span class="plus">+</span></summary>
+        <p>São formações teórico-práticas, individuais ou em turmas reduzidas, direcionadas a profissionais que já atuam na área e querem aprofundar técnica em sobrancelhas hiperrealistas, lip blush ou procedimentos paramédicos. Fale comigo para saber as próximas datas.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<section class="avaliacoes" id="avaliacoes">
+  <div class="wrap">
+    <span class="eyebrow">Reputação</span>
+    <div class="stars">★★★★★</div>
+    <div class="av-score">5.0 <span>/ 5 no Google</span></div>
+    <p style="max-width:520px;margin:14px auto 0;color:var(--ink-soft);">A confiança de quem já viveu a experiência é a melhor forma de conhecer o meu trabalho.</p>
+
+    <div class="av-grid">
+      <div class="av-card">
+        <div class="stars">★★★★★</div>
+        <p>"Laura é uma profissional maravilhosa e super perfecionista, com uma técnica única, incrivelmente realista, e também um doce de pessoa. Fiz (reconstruí) com ela a minha aréola, estou muito feliz, a auto-estima renasceu, trabalho fabuloso, efeito 3D super realista, uma perfeição 🙏🥰"</p>
+        <div class="who">— Célia Cunha</div>
+      </div>
+      <div class="av-card">
+        <div class="stars">★★★★★</div>
+        <p>"A Laura é uma profissional de excelência 👏🏻 para além de muito simpática e dedicada!"</p>
+        <div class="who">— Doroteia Andrade</div>
+      </div>
+      <div class="av-card">
+        <div class="stars">★★★★★</div>
+        <p>"Após muitas pesquisas encontrei o perfil da Laura no insta e fiquei impressionada com o trabalho que ela mostra nas fotos, mas mesmo assim estava receosa, mas agora sei que foi a melhor decisão que tomei. O procedimento que fiz com ela foi o nanoblanding nas sobrancelhas e ficou perfeito, exactamente como eu queria. Além do excelente trabalho, ela teve uma paciência incrível antes do procedimento, porque eu tinha muitas dúvidas e ela esclareceu todas sem exceção e sempre com simpatia. Eu já não a troco por ninguém e a recomendo sem qualquer hesitação :)"</p>
+        <div class="who">— Dina Rosário</div>
+      </div>
+      <div class="av-card">
+        <div class="stars">★★★★★</div>
+        <p>"Conheci os serviços da Laura pelo Google, até então desconhecia o processo da micropigmentação. Tinha umas sobrancelhas com falhas de pelo e muito ralinhas. Recomendo MUITO! A Laura é super profissional, atenta ao detalhe e aos traços do nosso rosto, deixando um aspecto super natural. O processo é muito fácil, não dói nada, nem é desconfortável, e a cicatrização é sem drama nenhum. Adorei! Obrigada Laura por todo o cuidado, até breve 🙏🩷"</p>
+        <div class="who">— Xana Malhoa</div>
+      </div>
+      <div class="av-card">
+        <div class="stars">★★★★★</div>
+        <p>"A Laura é uma excelente profissional. Com uma grande dedicação e competência no seu trabalho."</p>
+        <div class="who">— Maria Cristo</div>
+      </div>
+      <div class="av-card">
+        <div class="stars">★★★★★</div>
+        <p>"Laura é uma Micropigmentadora incrível. Das melhores do mercado Português. Já fiz sobrancelhas, lábios e eyeliner com ela e adoro. Laura é super minuciosa e prima sempre pelo natural."</p>
+        <div class="who">— Welica Freitas</div>
+      </div>
+    </div>
+
+    <a href="https://maps.app.goo.gl/LUxwrqQcHgAw2ahV6" target="_blank" rel="noopener" class="btn btn-solid" style="border-color:var(--green);background:var(--green);color:var(--cream);">Ver e deixar avaliação no Google</a>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="contato-grid">
+      <div>
+        <span class="eyebrow">Fale comigo</span>
+        <h2>Vamos agendar a sua avaliação</h2>
+        <p>Cada procedimento começa com uma avaliação personalizada — presencial ou por videochamada — para entender o seu objetivo e traçar o melhor plano.</p>
+
+        <div class="contact-list">
+          <div class="contact-item">
+            <div class="ic">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20.5 17.3c-.3 2.6-2.6 4.5-5.2 4.2C9 20.7 3.3 15 2.5 8.7 2.2 6.1 4.1 3.8 6.7 3.5c.5-.1 1 .2 1.2.7l1.5 3.4c.2.4.1.9-.2 1.2L7.8 10c-.3.3-.4.8-.2 1.1 1 1.9 2.6 3.5 4.5 4.5.4.2.8.1 1.1-.2l1.2-1.4c.3-.3.8-.4 1.2-.2l3.4 1.5c.5.2.8.7.7 1.2z" stroke="currentColor" stroke-width="1.3"/></svg>
+            </div>
+            <div><span>WhatsApp</span><a href="https://wa.me/351912697424" target="_blank" rel="noopener">+351 912 697 424</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="ic">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.3"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+            </div>
+            <div><span>Instagram</span><a href="https://instagram.com/lauradeparismicro" target="_blank" rel="noopener">@lauradeparismicro</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="ic">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.3"/></svg>
+            </div>
+            <div><span>E-mail</span><a href="mailto:lauradeparismicro@gmail.com">lauradeparismicro@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="ic">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="9" r="2.3" stroke="currentColor" stroke-width="1.3"/></svg>
+            </div>
+            <div><span>Atendimento</span><p>CR Clinic — Lisboa, Portugal</p></div>
+          </div>
+        </div>
+
+
+      </div>
+
+      <div class="map-card">
+        <h4>CR Clinic</h4>
+        <p>Confirme aqui a localização exata antes da sua visita.</p>
+        <div class="map-placeholder"><span>📍 Ver mapa</span></div>
+        <a href="https://maps.app.goo.gl/LUxwrqQcHgAw2ahV6" target="_blank" rel="noopener" class="btn btn-ghost" style="width:100%;justify-content:center;">Abrir no Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo-light-bg.png" alt="Laura de Paris">
+      </div>
+      <div class="foot-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#resultados">Portfólio</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato">Contacto</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Laura de Paris Micropigmentação. Todos os direitos reservados.</span>
+      <span>Lisboa · Brasil · em breve, Califórnia</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351912697424?text=Ol%C3%A1%20Laura%2C%20gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="27" height="27" viewBox="0 0 24 24" fill="none"><path d="M20.5 17.3c-.3 2.6-2.6 4.5-5.2 4.2C9 20.7 3.3 15 2.5 8.7 2.2 6.1 4.1 3.8 6.7 3.5c.5-.1 1 .2 1.2.7l1.5 3.4c.2.4.1.9-.2 1.2L7.8 10c-.3.3-.4.8-.2 1.1 1 1.9 2.6 3.5 4.5 4.5.4.2.8.1 1.1-.2l1.2-1.4c.3-.3.8-.4 1.2-.2l3.4 1.5c.5.2.8.7.7 1.2z" stroke="currentColor" stroke-width="1.4"/></svg>
+</a>
+
+<script>
+  // Menu mobile
+  const burger = document.getElementById('burgerBtn');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Fecha outros FAQs abertos ao abrir um novo (opcional, mais limpo)
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.addEventListener('toggle', () => {
+      if(item.open){
+        document.querySelectorAll('.faq-item').forEach(other => {
+          if(other !== item) other.removeAttribute('open');
+        });
+      }
+    });
+  });
+
+  // Tabs de resultados (visual apenas, mesma grelha por já não ter fotos reais)
+  document.querySelectorAll('.res-tab').forEach(tab=>{
+    tab.addEventListener('click', ()=>{
+      document.querySelectorAll('.res-tab').forEach(t=>t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
